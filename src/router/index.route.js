@@ -12,13 +12,13 @@ import categoryRoute from './service-categories.route.js'
 const router = Router();
 
 router
-    .use("user", userRoute)
-    .use("admin", adminRoute)
-    .use('address',addressRoute)
-    .use('booking', bookingRoute)
-    .use('cleaners', cleanersRoute)
-    .use('service', cleanServiceRoute)
-    .use('payment', paymentRoute)
-    .use('category',categoryRoute)
+    .use("/user", userRoute)
+    .use("/admin", adminRoute)
+    .use('/address',addressRoute)
+    .use('/booking', bookingRoute)
+    .use('/cleaners', cleanersRoute)
+    .use('/service', cleanServiceRoute)
+    .use('/payment', paymentRoute)
+    .use('/category',categoryRoute)
 
 export default router

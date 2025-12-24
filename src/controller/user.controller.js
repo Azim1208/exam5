@@ -18,6 +18,7 @@ class UserController extends BaseController {
             role: Roles.CUSTOMER,
             ...req.body
         });
+        
         return succesRes(res, newUser)
     });
 

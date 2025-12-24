@@ -4,6 +4,7 @@ import { connectDB } from './config/db.js';
 import { createSuperAdmin } from "./helpers/create-superadmin.js"
 import { errorHandler } from "./middlewares/error-handling.js"
 import router from './router/index.route.js';
+import { ApiError } from './utils/custom-error.js';
 
 const app = express();
 const PORT = envConfig.PORT;
@@ -14,6 +15,8 @@ await connectDB();
 await createSuperAdmin();
 
 app.use("/api", router)
+console.log("asdfg");
+
 app.all(/(.*)/, (req, res, next) => {
     next(new ApiError("not funt ulr", 404))
 })
